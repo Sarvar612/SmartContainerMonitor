@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: iot-container-monitor
+
+  datasource:
+    # InsForge Cloud PostgreSQL
+    url: jdbc:postgresql://i87sech2.us-east.database.insforge.app:5432/insforge?sslmode=require
+    username: postgres
+    password: df7e0ade9b3d029286a82deecb4df757
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update # Automatically sync schema with cloud DB
+    show-sql: true
+    properties:
+      hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+      "[hibernate.jdbc.lob.non_contextual_creation]": true

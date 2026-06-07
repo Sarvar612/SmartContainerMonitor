@@ -1,0 +1,17 @@
+### Fetch all containers (No Authentication Required)
+GET http://localhost:8080/api/containers
+
+###
+
+### Fetch specific container details
+GET http://localhost:8080/api/containers/1
+
+###
+
+### Fetch latest telemetry for a container
+GET http://localhost:8080/api/telemetry/container/1/latest
+
+###
+
+### Fetch telemetry history for a container
+GET http://localhost:8080/api/telemetry/container/1/history
